@@ -2,6 +2,25 @@
 
 🎓 Estudante de Desenvolvimento de Sistemas (SENAI)
 
+
+## ☕ Estudos e Exercícios com Java
+
+- **estudos-java** — Repositório dedicado aos meus estudos de Java, contendo exercícios práticos e exemplos desenvolvidos durante meu aprendizado.
+
+🔗 https://github.com/RuanFelixcode/estudos-java
+
+### Conteúdos praticados
+
+- 📦 Variáveis e tipos de dados
+- ⌨️ Entrada de dados com Scanner
+- 🔀 Estruturas condicionais (`if`, `else if` e `else`)
+- 🎯 Estrutura `switch/case`
+- ➗ Operadores aritméticos e ternários
+- 🔁 Estruturas de repetição (`while`)
+- ⛔ Utilização de `break`
+- 🎮 Exercício prático: jogo de adivinhação com números aleatórios
+
+*Repositório atualizado conforme avanço nos estudos de Java.*
 ---
 
 ## 🌐 Projetos Web — Django
