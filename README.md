@@ -155,7 +155,7 @@
 - https://github.com/RuanFelixcode/exercicios-logica.py
 
 - **Rascunhos de lógica**
-- https://github.com/RuanFelixcode/logica_no_papel
+- https://github.com/RuanFelixcode/rascunhos
 
 ### 🔀 Pseudocódigo e Fluxogramas
 
