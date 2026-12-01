@@ -99,7 +99,8 @@
 
 - **Controle de Estoque Desktop**
 - https://github.com/RuanFelixcode/controle_estoque_desktop
-- **Projeto De Estudo Mysql Senai
+
+- **Projeto De Estudo Mysql Senai**
 - https://github.com/RuanFelixcode/Projeto-Mysql-Senai
 
 ---
