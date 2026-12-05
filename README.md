@@ -2,7 +2,6 @@
 
 🎓 Estudante de Desenvolvimento de Sistemas (SENAI)
 
-
 ## ☕ Estudos e Exercícios com Java
 
 - **estudos-java** — Repositório dedicado aos meus estudos de Java, contendo exercícios práticos e exemplos desenvolvidos durante meu aprendizado.
@@ -21,12 +20,38 @@
 - 🎮 Exercício prático: jogo de adivinhação com números aleatórios
 
 *Repositório atualizado conforme avanço nos estudos de Java.*
+
 ---
 
 ## 🌐 Projetos Web — Django
 
+- **Loja-Doce-Encanto** — Loja virtual desenvolvida com Django, com catálogo de produtos, carrinho de compras e sistema de encomendas personalizadas.
+
+🔗 https://github.com/RuanFelixcode/Loja-Doce-Encanto
+
+### Funcionalidades
+
+- 🏠 Página inicial com vitrine de produtos
+- 🛍️ Catálogo de produtos organizado por categorias
+- 🔎 Página de detalhes dos produtos
+- 🛒 Carrinho de compras utilizando sessões do Django
+- ➕ Adição, remoção e alteração da quantidade de produtos
+- 💰 Cálculo de subtotais e total do carrinho
+- 📦 Controle de disponibilidade dos produtos
+- 🧁 Formulário para encomendas personalizadas
+- 🖼️ Upload de imagens de referência para encomendas
+- 📱 Geração de mensagens para finalização de pedidos pelo WhatsApp
+- 🛠️ Django Admin para gerenciamento de produtos, categorias e pedidos
+- 🗄️ SQLite e Django ORM
+- 🎨 Interface responsiva com Bootstrap 5 e CSS personalizado
+
+*Projeto desenvolvido para uma pequena confeitaria, com foco em facilitar a apresentação dos produtos e o recebimento de encomendas.*
+
+---
+
 - **django-sistema-tarefas** — Sistema de gerenciamento de tarefas desenvolvido com Django
-- https://github.com/RuanFelixcode/sistema-de-tarefas
+
+🔗 https://github.com/RuanFelixcode/sistema-de-tarefas
 
 ### Funcionalidades
 
@@ -45,7 +70,8 @@
 ---
 
 - **django-sistema-chamados** — Sistema de gerenciamento de chamados desenvolvido com Django
-- https://github.com/RuanFelixcode/django-sistema-chamados
+
+🔗 https://github.com/RuanFelixcode/django-sistema-chamados
 
 ### Funcionalidades
 
@@ -63,7 +89,8 @@
 ---
 
 - **django-loja-virtual** — Sistema web de loja virtual desenvolvido com Django
-- https://github.com/RuanFelixcode/django-loja-virtual
+
+🔗 https://github.com/RuanFelixcode/django-loja-virtual
 
 ### Funcionalidades
 
@@ -85,68 +112,84 @@
 ## ⚙️ Projetos de Automação
 
 - **sistema-AutoFolderSort**
-- https://github.com/RuanFelixcode/AutoFolderSort
+
+🔗 https://github.com/RuanFelixcode/AutoFolderSort
 
 ---
 
 ## 🗄️ Projetos com Banco de Dados
 
 - **sistema-biblioteca**
-- https://github.com/RuanFelixcode/sistema-biblioteca
+
+🔗 https://github.com/RuanFelixcode/sistema-biblioteca
 
 - **controle_estoque_terminal**
-- https://github.com/RuanFelixcode/controle_estoque_terminal
+
+🔗 https://github.com/RuanFelixcode/controle_estoque_terminal
 
 - **Controle de Estoque Desktop**
-- https://github.com/RuanFelixcode/controle_estoque_desktop
+
+🔗 https://github.com/RuanFelixcode/controle_estoque_desktop
 
 - **Projeto De Estudo Mysql Senai**
-- https://github.com/RuanFelixcode/Projeto-Mysql-Senai
+
+🔗 https://github.com/RuanFelixcode/Projeto-Mysql-Senai
 
 ---
 
 ## 🖥️ Estudos e Exercícios com Flet
 
 - **RuanFelixcode-exercicios-flet**
-- https://github.com/RuanFelixcode/exercicios-flet/tree/main
+
+🔗 https://github.com/RuanFelixcode/exercicios-flet/tree/main
 
 ---
 
 ## 📋 Projetos de Lógica de Programação
 
 - **Sistema Bancário Simples (Python)**
-- https://github.com/RuanFelixcode/sistema-bancario-python
+
+🔗 https://github.com/RuanFelixcode/sistema-bancario-python
 
 - **python-student-manager-basic**
-- https://github.com/RuanFelixcode/python-student-manager-basic
+
+🔗 https://github.com/RuanFelixcode/python-student-manager-basic
 
 - **Sistema-de-Controle-de-Estoque.py**
-- https://github.com/RuanFelixcode/Sistema-de-Controle-de-Estoque.py
+
+🔗 https://github.com/RuanFelixcode/Sistema-de-Controle-de-Estoque.py
 
 - **Validar-Cadastro.py**
-- https://github.com/RuanFelixcode/Validar-Cadastro.py
+
+🔗 https://github.com/RuanFelixcode/Validar-Cadastro.py
 
 - **estatisticas-jogadores**
-- https://github.com/RuanFelixcode/estatisticas-jogadores
+
+🔗 https://github.com/RuanFelixcode/estatisticas-jogadores
 
 - **gerenciador-de-jogos**
-- https://github.com/RuanFelixcode/gerenciador-de-jogos
+
+🔗 https://github.com/RuanFelixcode/gerenciador-de-jogos
 
 - **Analisador de Consumo Sustentável**
-- https://github.com/RuanFelixcode/Analisador-de-Consumo-Sustent-vel
+
+🔗 https://github.com/RuanFelixcode/Analisador-de-Consumo-Sustent-vel
 
 ---
 
 ## 🤝 Contribuições e Projetos Colaborativos
 
 - **Contribuição Open Source — DIO Lab Open Source**
-- https://github.com/RuanFelixcode/dio-lab-open-source
+
+🔗 https://github.com/RuanFelixcode/dio-lab-open-source
 
 - **Mecanismos de Segurança Digital (SENAI)**
-- https://github.com/RuanFelixcode/Mecanismos-de-Seguran-a-Digital/tree/main
+
+🔗 https://github.com/RuanFelixcode/Mecanismos-de-Seguran-a-Digital/tree/main
 
 - **Projeto de Desenvolvimento Sustentável (SENAI)**
-- https://github.com/RuanFelixcode/Projeto-de-Desenvolvimento-Sustent-vel
+
+🔗 https://github.com/RuanFelixcode/Projeto-de-Desenvolvimento-Sustent-vel
 
 ---
 
@@ -155,20 +198,25 @@
 ### 🐍 Python
 
 - **Exercícios em Python**
-- https://github.com/RuanFelixcode/exercicios-logica.py
+
+🔗 https://github.com/RuanFelixcode/exercicios-logica.py
 
 - **Rascunhos de lógica**
-- https://github.com/RuanFelixcode/rascunhos
+
+🔗 https://github.com/RuanFelixcode/rascunhos
 
 ### 🔀 Pseudocódigo e Fluxogramas
 
 - **Fluxogramas**
-- https://github.com/RuanFelixcode/fluxogramas-exercicios
+
+🔗 https://github.com/RuanFelixcode/fluxogramas-exercicios
 
 - **Pseudocódigo**
-- https://github.com/RuanFelixcode/pseudocodigo
+
+🔗 https://github.com/RuanFelixcode/pseudocodigo
 
 ### 🔌 Eletrônica
 
 - **Montagem de circuitos no Tinkercad**
-- https://github.com/RuanFelixcode/montagem_de_circuitos_no_Tinkercad
+
+🔗 https://github.com/RuanFelixcode/montagem_de_circuitos_no_Tinkercad
